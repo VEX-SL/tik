@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "provider": "google",
+    "model": "gemini-3.5-flash-lite",
+    "updatedAt": "2026-12-16T13:40:46.150Z"
+  },
+  "story": {
+    "title": "Veil of Lies",
+    "genre": "Revenge for her boyfriend's betrayal (Blending the narrator's voice as Jae-woo's dark psychological facet with character dialogue)",
+    "logline": "When a quiet high‑school art student discovers her charismatic boyfriend is betraying her for status, a ruthless inner voice awakens within her mind, turning Seoul's shadows into a dangerous playground of meticulous revenge.",
+    "premise": "Set in Seoul’s bustling high school, the story follows Jae‑woo, a quiet art student whose life spirals after discovering her charismatic senior boyfriend, Hae‑jin, is courting her neighbor Mi-yeon to lock in a family business alliance. Instead of a supernatural presence, the Narrator is strictly defined as Jae-woo’s own suppressed rage and tactical intellect fracturing off into an internal voice. As Jae-woo plots her revenge, she plants early seeds of moral doubt that complicate her campaign. Infiltrating Hae‑jin’s social circle, she unearths family secrets, a deep betrayal from her best friend Seong‑woo, and a final psychological reckoning that forces Jae‑woo to choose between consuming herself in vengeance or reclaiming her humanity.",
+    "fullPlot": "Jae‑woo’s world shatters when she catches Hae‑jin and Mi‑yeon together. Her fractured psyche splits into an internal tactical voice—her own suppressed rage—whispering dark strategies that exploit her artistic talents. She enrolls in Hae‑jin’s club, beginning a slow-burn infiltration that plants early seeds of moral hesitation within her own conscience. She gathers evidence, manipulates social media, and watches Hae‑jin grow paranoid. Meanwhile, her best friend Seong‑woo unknowingly aids Hae‑jin’s schemes due to a secret family alliance driven by Seong-woo's mother. As Jae‑woo’s plan escalates through public exposures and psychological traps, she discovers that Hae‑jin’s betrayal stems from desperate compliance with his father’s corporate ambitions. In the climactic confrontation, Jae‑woo exposes Hae‑jin completely, but confronts the terrifying reality that her 'Narrator' is merely her own mind's dark creation. Choosing redemption over total self-destruction, Jae‑woo walks away from the shadows, leaving her internal voice to fade into silence as she steps into a hopeful future.",
+    "timelineRules": "1) Jae‑woo’s revenge plan spans exactly seven well-paced parts, allowing natural emotional shifts and early moral doubt to develop. 2) The Narrator is strictly Jae-woo's inner psychological voice, manifesting sharp strategic advice tied directly to her escalating fury and self-doubt. 3) Seong‑woo’s betrayal is revealed in part 4; his mother’s involvement is disclosed in part 5. 4) Hae‑jin’s father’s business deal is a deep-seated background element that surfaces as his core motivation in part 6. 5) All flashbacks and revelations reference earlier scenes, such as Jae‑woo’s initial sketch of Hae‑jin. 6) The final choice between vengeance and redemption in part 7 is a direct, earned consequence of her cumulative actions and the psychological toll of her inner voice."
+  },
+  "parts": [
+    {
+      "partNumber": 1,
+      "title": "The First Sketch",
+      "summary": "Jae‑woo discovers Hae‑jin’s affair with Mi‑yeon via a clandestine text. Her mind fractures into a sharp, cynical inner voice—the Narrator—encouraging retaliation while planting the first seeds of moral hesitation.",
+      "keyEvents": [
+        "Jae‑woo reads Hae‑jin’s text, realizing the betrayal with devastating clarity",
+        "Her inner voice (the Narrator) speaks up, offering cold, calculated revenge strategies",
+        "Jae‑woo enrolls in the school’s art club to quietly observe Hae‑jin",
+        "She sketches Hae‑jin in a tense pose, feeling an immediate pang of guilt over her deceptive new mindset"
+      ],
+      "emotionalShift": "Jae‑woo transitions from pure heartbreak to a chilling resolve, though a persistent internal dread warns her of the path she is choosing.",
+      "cliffhanger": "The inner voice reminds her that infiltrating Hae‑jin’s inner circle requires total emotional detachment, pushing her closer to the edge."
+    },
+    {
+      "partNumber": 2,
+      "title": "Mask of Friendship",
+      "summary": "Jae‑woo deepens her infiltration, posing as a supportive new presence in Hae‑jin’s social club while experiencing her first wave of ethical doubt.",
+      "keyEvents": [
+        "Jae‑woo attends the club gathering, smoothly integrating with Hae‑jin’s friends",
+        "She uncovers the superficiality of Hae‑jin and Mi-yeon's interactions",
+        "The inner voice urges her to plant a minor rumor about Hae‑jin’s financial standing",
+        "Jae‑woo hesitates, questioning if she is becoming just as manipulative as him"
+      ],
+      "emotionalShift": "Jae‑woo feels the intoxicating thrill of psychological control, instantly countered by waves of nausea at her own deception.",
+      "cliffhanger": "The inner voice notes that the seed of doubt has been planted, but warns that turning back now is impossible."
+    },
+    {
+      "partNumber": 3,
+      "title": "Paranoia Blooming",
+      "summary": "The rumor takes root. Hae‑jin shows signs of paranoia, and Jae‑woo watches her psychological fracture widen as the inner voice grows more dominant.",
+      "keyEvents": [
+        "Hae‑jin exhibits visible anxiety over the spread of financial rumors in school",
+        "Jae‑woo uses her art class as an alibi while secretly documenting his stress",
+        "Seong‑woo inadvertently steps in, recommending a joint project to help Hae‑jin regain composure",
+        "Jae‑woo notices Seong-woo's unusual protectiveness toward Hae‑jin, sparking early suspicion"
+      ],
+      "emotionalShift": "Jae‑woo becomes increasingly detached, relying entirely on her inner voice to suppress her empathy.",
+      "cliffhanger": "The inner voice whispers that Seong-woo is hiding a deeper loyalty, signaling an impending fracture in their friendship."
+    },
+    {
+      "partNumber": 4,
+      "title": "Shadows Unveiled",
+      "summary": "The plan accelerates into the open. Jae‑woo leaks digital evidence of Hae‑jin’s affair, triggering social collapse and unmasking Seong-woo's betrayal.",
+      "keyEvents": [
+        "Jae‑woo posts compiled evidence of Hae‑jin and Mi‑yeon's affair on the school platform",
+        "Classmates turn on Hae‑jin, destroying his immaculate reputation overnight",
+        "Seong‑woo confronts Jae‑woo in tears, exposing his complicity and his family's alliance with Hae-jin",
+        "The inner voice pushes Jae‑woo to show zero mercy, despite Seong-woo's heartbreak"
+      ],
+      "emotionalShift": "Vengeance feels thrillingly justified, yet the betrayal of her best friend leaves Jae‑woo hollow and morally conflicted.",
+      "cliffhanger": "The inner voice hints that Seong-woo is merely a pawn, and the true mastermind pulling the strings is much closer to home."
+    },
+    {
+      "partNumber": 5,
+      "title": "The Mastermind's Web",
+      "summary": "Jae‑woo uncovers the corporate and familial pressures behind the betrayal, confronting Seong-woo's mother while her inner voice demands total destruction.",
+      "keyEvents": [
+        "Jae‑woo discovers evidence that Hae‑jin’s father arranged the relationship with Mi-yeon for corporate leverage",
+        "She confronts Seong‑woo’s mother, who coldly confesses to orchestrating the entire social chess match",
+        "Jae‑woo experiences severe psychological strain as her inner voice urges her to ruin everyone involved",
+        "She looks back at her initial sketch of Hae‑jin, realizing how far she has strayed from her art and true self"
+      ],
+      "emotionalShift": "Jae‑woo’s sense of absolute control shatters as she realizes she was manipulated into becoming a weapon by her own repressed rage.",
+      "cliffhanger": "The inner voice issues a final demand for complete annihilation at the upcoming school courtyard showdown."
+    },
+    {
+      "partNumber": 6,
+      "title": "The Courtyard Reckoning",
+      "summary": "In the climax at the school courtyard, Jae‑woo corners Hae‑jin with the absolute truth of his father's schemes, reaching the ultimate crossroad of her vendetta.",
+      "keyEvents": [
+        "Jae‑woo confronts Hae‑jin publicly in the courtyard, exposing the business arrangements driving his deceit",
+        "Hae‑jin breaks down, admitting his terror of failure and the heavy expectations of his family",
+        "The inner voice screams at Jae‑woo to finish him off and claim complete victory",
+        "Jae‑woo stares at Hae‑jin’s broken form and recognizes her own reflection in his misery"
+      ],
+      "emotionalShift": "The burning desire for revenge suddenly cools into profound clarity; Jae‑woo realizes continuing down this path destroys her soul.",
+      "cliffhanger": "Jae‑woo makes her silent choice, silencing the inner voice as she raises her hand not to strike, but to offer release."
+    },
+    {
+      "partNumber": 7,
+      "title": "Dawn of Redemption",
+      "summary": "Jae‑woo chooses redemption over total vengeance, letting go of the darkness, walking away from the school, and leaving her inner voice to fade into silence.",
+      "keyEvents": [
+        "Jae‑woo offers Hae‑jin quiet forgiveness instead of public destruction",
+        "She refocuses her artistic talents on healing mural and community projects for the school",
+        "The internal tactical voice—her dark psychological facet—gradually dissolves into silence",
+        "Jae‑woo leaves the school gates behind, stepping out into a bright sunrise with her true artistic identity restored"
+      ],
+      "emotionalShift": "Jae‑woo transforms completely from a vengeful schemer into a hopeful artist, feeling entirely free and at peace.",
+      "cliffhanger": "None; the story concludes with Jae‑woo looking toward a brilliant sunrise, symbolizing absolute new beginnings."
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_1",
+      "name": "Jae‑woo Kim",
+      "role": "Protagonist",
+      "ageAppearance": "Early 20s, high school senior",
+      "personality": "Quiet, observant, introspective, fiercely loyal but prone to deep self-doubt. She is meticulous, turning art into a weapon while battling her own emerging moral conscience.",
+      "motivations": "Initially seeks revenge to reclaim her dignity; later struggles against her dark inner voice to choose redemption and personal growth.",
+      "relationships": "Boyfriend Hae‑jin (former), best friend Seong‑woo, neighbor Mi‑yeon (enemy), the Narrator (her own dark inner psychological voice).",
+      "speakingStyle": "Soft, measured, often uses art metaphors. When angry, her voice tightens and her words become sharper.",
+      "voiceProfile": "Low‑mid female voice, slight Seoul dialect, emotional range from melancholy to fierce.",
+      "manhwaVisualPrompt": "Long, dark brown straight hair tied in a loose ponytail; almond‑shaped hazel eyes; delicate features with a faint scar above her left eyebrow; slim, slightly athletic build; wears a charcoal gray school blazer over a white blouse, black skinny jeans, and simple white sneakers. Lighting is cool with soft shadows to emphasize her introspective aura."
+    },
+    {
+      "id": "char_2",
+      "name": "Hae‑jin Park",
+      "role": "Love Interest / Antagonist",
+      "ageAppearance": "Mid‑20s, senior high school student",
+      "personality": "Charismatic, confident, manipulative, but deeply insecure underneath. He hides his terror of failing his family's corporate expectations behind a charming facade.",
+      "motivations": "Seeks power, status, and parental approval, willing to manipulate relationships for corporate gain.",
+      "relationships": "Boyfriend Jae‑woo (former), neighbor Mi‑yeon (lover), father (businessman), friend Seong‑woo (ally).",
+      "speakingStyle": "Smooth, confident, uses witty remarks; when threatened, his tone drops to a calm menace.",
+      "voiceProfile": "High‑mid male voice, polished, with a subtle confidence. Can shift to a calm but menacing tone.",
+      "manhwaVisualPrompt": "Short, dark brown hair with a slight wave, styled with a subtle side part; dark brown sharp eyes with a calculating gaze; strong jawline, slightly chiseled features; athletic build; wears a crisp white button‑down, a navy blazer, black trousers, and polished shoes. Lighting is warm with dramatic highlights to emphasize his charisma."
+    },
+    {
+      "id": "char_3",
+      "name": "Seong‑woo Lee",
+      "role": "Best Friend / Secondary Antagonist",
+      "ageAppearance": "Early 20s, high school senior",
+      "personality": "Loyal, supportive, but naive. He is secretly influenced by his mother’s corporate ambitions.",
+      "motivations": "Desires acceptance and success; hides his complicit role in Hae‑jin’s scheme due to family pressure.",
+      "relationships": "Best friend Jae‑woo, mother (the mastermind), Hae‑jin (ally).",
+      "speakingStyle": "Warm, encouraging, uses simple vocabulary. When conflicted, his tone becomes hesitant.",
+      "voiceProfile": "Mid‑female voice, gentle, with a slight South Korean accent. Range from supportive to conflicted.",
+      "manhwaVisualPrompt": "Medium-length black hair, slightly messy; dark brown eyes, soft expression; round face with a friendly smile; medium build; wears a pastel hoodie over a plain T‑shirt, denim jeans, and sneakers. Lighting is neutral with soft highlights to emphasize his approachable nature."
+    },
+    {
+      "id": "char_4",
+      "name": "Mi‑yeon Park",
+      "role": "Neighbor / Antagonist",
+      "ageAppearance": "Early 20s, high school senior",
+      "personality": "Sly, ambitious, confident. She acts as the catalyst for Jae‑woo’s discovery.",
+      "motivations": "Seeks a powerful ally in Hae‑jin to elevate her social status.",
+      "relationships": "Neighbor to Jae‑woo, lover to Hae‑jin.",
+      "speakingStyle": "Cheerful, flirtatious, uses colloquial expressions. When threatened, her voice becomes sharp.",
+      "voiceProfile": "High‑female voice, playful, with a subtle accent. Range from bubbly to sharp.",
+      "manhwaVisualPrompt": "Long, straight black hair with a side braid; bright blue eyes with a mischievous glint; sharp cheekbones; slender build; wears a trendy oversized jacket over a graphic tee, ripped jeans, and chunky boots. Lighting is warm with vibrant highlights to showcase her boldness."
+    },
+    {
+      "id": "char_5",
+      "name": "Narrator (Jae-woo's Inner Voice)",
+      "role": "Inner Psychological Facet",
+      "ageAppearance": "Non‑physical, internal mental construct",
+      "personality": "Cold, cynical, sharp, and strategic. Represents Jae-woo’s suppressed rage and tactical brilliance fracturing off into a separate internal dialogue.",
+      "motivations": "To push Jae‑woo toward absolute revenge and self-preservation; ultimately revealed as a byproduct of her own trauma.",
+      "relationships": "Existing strictly inside Jae-woo's mind as her darker conscience.",
+      "speakingStyle": "Poetic, cutting, uses metaphors; tone shifts from whispering doubt to demanding vengeance.",
+      "voiceProfile": "Soft, echoing, intimate internal voice with a slight whispering quality. Range from soothingly deceptive to chilling.",
+      "manhwaVisualPrompt": "No physical form in the real world, but visualized in stylistic mental panels as a translucent, swirling mist of charcoal and deep blue inside Jae-woo's mind, reflecting her hazel eyes with a sharper, glowing edge."
+    }
+  ],
+  "scenes": [
+    {
+      "partNumber": 1,
+      "sceneNumber": 1,
+      "location": "Seoul High School Art Studio",
+      "timeOfDay": "Late afternoon, cool blue hour lighting contrasted with a sharp warm backlight from the studio windows",
+      "estimatedDurationSec": 25,
+      "sceneSummary": "Jae-woo stares at a clandestine text on her phone exposing Hae-jin's affair. Her inner psychological voice awakens, steering her toward cold retribution as she begins a tense sketch of Hae-jin in the art club.",
+      "shots": [
+        {
+          "shotNumber": 1,
+          "shotType": "Close-up",
+          "cameraMovement": "Slow push-in on the illuminated smartphone screen",
+          "charactersPresent": [
+            "Jae‑woo Kim"
+          ],
+          "actionAndBodyLanguage": "Jae-woo's slender fingers grip her phone tightly, knuckles turning white. Her charcoal pencil slips from her grasp, rolling across the wooden desk.",
+          "facialExpression": "Wide, trembling hazel eyes reflecting the harsh light of the screen; lips parted in breathless shock.",
+          "visualPromptManhwa": "Manhwa style close-up of a smartphone screen showing a text message preview: 'Meet me at the rooftop tonight, Hae-jin.' Cool blue ambient lighting with sharp contrast on trembling fingers and expressive, shock-widened hazel eyes with crisp linework."
+        },
+        {
+          "shotNumber": 2,
+          "shotType": "Over-the-shoulder",
+          "cameraMovement": "Slow tilt down from Jae-woo's face to her sketchbook",
+          "charactersPresent": [
+            "Jae‑woo Kim",
+            "Narrator (Jae-woo's Inner Voice)"
+          ],
+          "actionAndBodyLanguage": "Jae-woo slowly picks up her charcoal pencil, her hand hovering over a blank page before aggressively dragging the tip across paper with sharp, forceful strokes.",
+          "facialExpression": "Her expression hardens instantly; the softness in her eyes vanishes, replaced by a cold, calculating glare.",
+          "visualPromptManhwa": "Over-the-shoulder shot in manhwa style showing Jae-woo sketching a sharp, angular portrait of Hae-jin. Swirling dark blue and charcoal mist faintly overlays the background of her mind. Dramatic side lighting highlighting her determined jawline and the faint scar above her eyebrow."
+        },
+        {
+          "shotNumber": 3,
+          "shotType": "Medium Shot",
+          "cameraMovement": "Subtle pan right following Hae-jin entering the art studio doorway in the background",
+          "charactersPresent": [
+            "Jae‑woo Kim",
+            "Hae‑jin Park"
+          ],
+          "actionAndBodyLanguage": "Jae-woo freezes mid-stroke, her eyes locking onto Hae-jin's reflection in the window glass as he flashes his signature charismatic smile to someone off-screen.",
+          "facialExpression": "Eyes narrowed into a piercing gaze, a mixture of deep heartache and sudden, chilling resolve.",
+          "visualPromptManhwa": "Medium shot with a sharp depth of field. Jae-woo in the sharp foreground casting a cold look toward Hae-jin in the blurred background. Hae-jin bathed in warm, deceptive sunlight while Jae-woo is trapped in cool, moody shadows."
+        }
+      ],
+      "audioLines": [
+        {
+          "order": 1,
+          "shotNumber": 1,
+          "type": "sfx",
+          "speaker": "SFX",
+          "emotionOrTone": "Sharp, sudden",
+          "line": "[Phone vibration buzzes twice, followed by a soft clatter of a charcoal pencil hitting the wooden floor]"
+        },
+        {
+          "order": 2,
+          "shotNumber": 2,
+          "type": "inner_voice",
+          "speaker": "Narrator (Jae-woo's Inner Voice)",
+          "emotionOrTone": "Cold, whispering, cynical",
+          "line": "Look at how easily he traded your devotion for an alliance. Do you mourn the fool, Jae-woo... or do you sharpen the blade?"
+        },
+        {
+          "order": 3,
+          "shotNumber": 3,
+          "type": "spoken_dialogue",
+          "speaker": "Hae‑jin Park",
+          "emotionOrTone": "Smooth, confident, charismatic",
+          "line": "Working late on your art again, Jae-woo? Dedication like that is why I keep you close."
+        },
+        {
+          "order": 4,
+          "shotNumber": 3,
+          "type": "inner_voice",
+          "speaker": "Narrator (Jae-woo's Inner Voice)",
+          "emotionOrTone": "Chilling, calculating, dark",
+          "line": "Keep me close? Oh, Hae-jin... you have no idea how close I'm about to get. Drop the hesitation. Infiltrate their circle, or be consumed by it."
+        }
+      ],
+      "transitionOut": "A sharp match-cut on the dark scratch of charcoal piercing through the sketch paper, transitioning into Part 2 as Jae-woo makes her first calculated move into Hae-jin's social circle."
+    }
+  ]
+}
