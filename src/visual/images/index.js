@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import sharp from 'sharp';
 import { generateImage } from '../../ai/index.js';
 import { VISUAL_IMAGE_CONFIG } from './config.js';
 import { buildCharacterRefPrompt, buildShotImagePrompt } from './prompts.js';
@@ -88,13 +89,6 @@ export async function generateSceneShotImages({
   const updatedShots = [];
 
   for (const shot of targetScene.shots || []) {
-    const prompt = buildShotImagePrompt({
-      storyData,
-      scene: targetScene,
-      shot,
-      characterRefs,
-    });
-
     const presentNames = Array.isArray(shot?.charactersPresent) ? shot.charactersPresent : [];
     const matchedChars = characters.filter((ch) =>
       presentNames.some(
@@ -105,23 +99,37 @@ export async function generateSceneShotImages({
     );
 
     const referenceImages = [];
-    for (const ch of matchedChars) {
+    const referenceCharacterNames = [];
+    for (const ch of matchedChars.slice(0, 4)) {
       const ref = characterRefs?.[ch.id];
       if (ref?.imagePath) {
         try {
-          const buf = await fs.readFile(ref.imagePath);
-          const isJpg = ref.imagePath.toLowerCase().endsWith('.jpg') || ref.imagePath.toLowerCase().endsWith('.jpeg');
+          const original = await fs.readFile(ref.imagePath);
+          const buf = await sharp(original)
+            .rotate()
+            .resize(511, 511, { fit: 'inside', withoutEnlargement: true })
+            .png()
+            .toBuffer();
           referenceImages.push({
             buffer: buf,
-            fileName: ref.fileName || path.basename(ref.imagePath),
-            mimeType: isJpg ? 'image/jpeg' : 'image/png',
-            ext: isJpg ? 'jpg' : 'png',
+            fileName: `${path.parse(ref.fileName || ref.imagePath).name}.png`,
+            mimeType: 'image/png',
+            ext: 'png',
           });
+          referenceCharacterNames.push(ch.name);
         } catch {
           // Skip if a reference image file is missing on disk
         }
       }
     }
+
+    const prompt = buildShotImagePrompt({
+      storyData,
+      scene: targetScene,
+      shot,
+      characterRefs,
+      referenceCharacterNames: provider === 'nvidia' ? [] : referenceCharacterNames,
+    });
 
     const result = await generateImage({
       provider,
@@ -143,7 +151,8 @@ export async function generateSceneShotImages({
       imageMeta: {
         provider: result.provider,
         model: result.model,
-        referenceCount: referenceImages.length,
+        referenceCount: result.referenceImagesUsed ?? referenceImages.length,
+        ...(result.referenceNote ? { referenceNote: result.referenceNote } : {}),
         generatedAt: new Date().toISOString(),
       },
     });

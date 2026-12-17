@@ -6,9 +6,12 @@ export const DEFAULT_MODELS = {
 };
 
 export const DEFAULT_IMAGE_MODELS = {
-  huggingface: process.env.HF_IMAGE_MODEL?.trim() || 'black-forest-labs/FLUX.1-dev',
   cloudflare: process.env.CF_IMAGE_MODEL?.trim() || '@cf/black-forest-labs/flux-2-dev',
+  ovh: process.env.OVH_IMAGE_MODEL?.trim() || 'stable-diffusion-xl-base-v10',
+  aihorde: process.env.AIHORDE_IMAGE_MODEL?.trim() || 'any',
 };
+
+export const DEFAULT_IMAGE_PROVIDER = process.env.IMAGE_PROVIDER?.trim();
 
 export const SUPPORTED_PROVIDERS = Object.keys(DEFAULT_MODELS);
 export const SUPPORTED_IMAGE_PROVIDERS = Object.keys(DEFAULT_IMAGE_MODELS);
@@ -17,8 +20,7 @@ const ENV_KEY_MAP = {
   google: ['GEMINI_API_KEY', 'GOOGLE_API_KEY'],
   groq: ['GROQ_API_KEY'],
   openrouter: ['OPENROUTER_API_KEY'],
-  cloudflare: ['CLOUDFLARE_API_TOKEN'],
-  huggingface: ['HF_TOKEN', 'HUGGINGFACE_API_KEY'],
+  cloudflare: ['CLOUDFLARE_API_TOKEN']
 };
 
 export function getApiKey(provider) {

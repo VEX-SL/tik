@@ -1,11 +1,12 @@
 import path from 'node:path';
+import { DEFAULT_IMAGE_PROVIDER } from '../../ai/config.js';
 
 export const VISUAL_IMAGE_CONFIG = {
   baseOutputDir: path.resolve(process.cwd(), 'assets', 'veil-of-lies'),
   charactersDir: 'characters',
   scenesDir: 'scenes',
-  defaultProvider: process.env.IMAGE_PROVIDER?.trim() || 'cloudflare',
-  defaultModel: process.env.IMAGE_MODEL?.trim() || '',
+  defaultProvider: DEFAULT_IMAGE_PROVIDER,
+  defaultModel: '',
   characterSheetSize: { width: 768, height: 1024 },
   shotVerticalSize: { width: 768, height: 1344 },
   storyStyle:
